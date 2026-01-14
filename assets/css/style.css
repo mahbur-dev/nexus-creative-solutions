@@ -64,7 +64,7 @@ body {
     overflow: hidden;
     background: linear-gradient(rgba(2, 16, 38, 0.75),
             rgba(2, 16, 38, 0.75)),
-        url('/assets/images/hero-bg.png') center/cover no-repeat;
+        url('assets/images/hero-bg.png') center/cover no-repeat;
 }
 
 .hero-content {
