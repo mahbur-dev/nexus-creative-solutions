@@ -1,0 +1,367 @@
+:root {
+    --primary: #0A5ED7;
+    --accent: #00ffe0;
+    --dark1: #021026;
+    --dark2: #0B1C3D;
+    --glass: rgba(255, 255, 255, 0.12);
+    --border: rgba(255, 255, 255, 0.2);
+}
+
+/* ===== GLOBAL ===== */
+body {
+    background: linear-gradient(135deg, var(--dark2), var(--dark1));
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+/* Glass Navbar Effect */
+.glass-nav {
+    background: rgba(0, 0, 0, 0.233);
+    /* semi-transparent */
+    backdrop-filter: blur(12px);
+    border-radius: 10px;
+    transition: background 0.3s ease, padding 0.3s ease;
+}
+
+/* Navbar links */
+.glass-nav .nav-link {
+    transition: color 0.3s, transform 0.3s;
+}
+
+.glass-nav .nav-link:hover {
+    color: #0dcaf0;
+    /* cyan hover */
+    transform: translateY(-2px);
+}
+
+/* Active link style */
+.glass-nav .nav-link.active {
+    color: #ffc107;
+    /* yellow for active */
+    font-weight: 600;
+}
+
+/* Hamburger icon color */
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
+
+
+/* ===== HERO ===== */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(rgba(2, 16, 38, 0.75),
+            rgba(2, 16, 38, 0.75)),
+        url('/assets/images/hero-bg.png') center/cover no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+    padding: 40px 20px;
+    background: transparent;
+    /* CHANGE */
+    backdrop-filter: none;
+    /* CHANGE */
+    border-radius: 0;
+    /* CHANGE */
+}
+
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: auto;
+    opacity: .9;
+}
+
+.bg-soft {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.06));
+}
+
+.step-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+    background: var(--primary);
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+}
+
+.btn-primary:hover {
+    background: var(--accent);
+    color: #000;
+}
+
+.btn-outline-light {
+    border-radius: 30px;
+    padding: 12px 30px;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+
+/* ===== SERVICE CARDS ===== */
+.service-card {
+    background: var(--glass);
+    backdrop-filter: blur(14px);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px 25px;
+    text-align: center;
+    transition: .3s;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: var(--accent);
+}
+
+.tech-card {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tech-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Portfolio-specific styles */
+.portfolio-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.portfolio-card h5 {
+    font-weight: 600;
+}
+
+.portfolio-card p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.filter-btns .btn {
+    margin: 0 5px 10px 0;
+}
+
+/* ===== FOOTER ===== */
+.footer-section {
+    position: relative;
+    background: rgba(255, 255, 255, 0.08);
+    border-top: 1px solid var(--border);
+    padding: 60px 0 40px;
+    overflow: hidden;
+}
+
+.footer-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.footer-section .container {
+    position: relative;
+    z-index: 2;
+    /* 🔴 MOST IMPORTANT FIX */
+}
+
+
+.footer-section h5,
+.footer-section h6 {
+    color: #fff;
+}
+
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--accent);
+}
+
+.footer-social a {
+    margin-left: 12px;
+    font-size: 22px;
+    text-decoration: none;
+    color: #ffffff;
+    /* 🔴 REQUIRED */
+    opacity: 0.9;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social a:hover {
+    transform: translateY(-4px);
+    color: var(--accent);
+}
+
+
+
+.footer-section hr {
+    margin: 30px 0;
+}
+
+
+
+#whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+#whatsapp-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#whatsapp-btn:hover {
+    transform: scale(1.1);
+}
+
+
+/* ===== BACKGROUND BLOBS ===== */
+.bg-animation {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.blob {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    filter: blur(70px);
+    animation: float 20s infinite alternate;
+}
+
+.blue {
+    background: rgba(10, 94, 215, .35)
+}
+
+.pink {
+    background: rgba(255, 0, 120, .35)
+}
+
+.cyan {
+    background: rgba(0, 255, 200, .35)
+}
+
+.one {
+    top: 10%;
+    left: 10%
+}
+
+.two {
+    top: 60%;
+    left: 15%
+}
+
+.three {
+    top: 30%;
+    left: 60%
+}
+
+.four {
+    top: 20%;
+    left: 80%
+}
+
+.five {
+    top: 70%;
+    left: 70%
+}
+
+@keyframes float {
+    from {
+        transform: translate(0, 0)
+    }
+
+    to {
+        transform: translate(60px, -80px)
+    }
+}

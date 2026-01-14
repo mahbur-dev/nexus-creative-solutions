@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio | CodeCraftor Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Main Style -->
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+
+</style>
+</head>
+<body>
+
+
+<!-- ===== BACKGROUND ===== -->
+  <div class="bg-animation">
+    <span class="blob one blue"></span>
+    <span class="blob two pink"></span>
+    <span class="blob three blue"></span>
+    <span class="blob four cyan"></span>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav py-3 shadow-sm">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand fw-bold fs-4 text-white" href="#">CodeCraftor</a>
+
+      <!-- Hamburger Toggle for Mobile -->
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link active text-white fw-semibold" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="portfolio.html">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero-section">
+  <div class="hero-content text-center" data-aos="zoom-in">
+    <h1 class="fw-bold">Our Portfolio</h1>
+    <p class="mt-3">Check out some of the projects we’ve built for our clients.</p>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO FILTER ===== -->
+<section class="section">
+  <div class="container text-center">
+    <div class="filter-btns mb-4">
+      <button class="btn btn-outline-primary active" data-filter="all">All</button>
+      <button class="btn btn-outline-primary" data-filter="web">Web</button>
+      <button class="btn btn-outline-primary" data-filter="mobile">Mobile</button>
+      <button class="btn btn-outline-primary" data-filter="erp">ERP/CRM</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO GRID ===== -->
+<section class="section">
+  <div class="container">
+    <div class="row g-4" id="portfolio-grid">
+
+      <!-- Portfolio Item 1 -->
+      <div class="col-md-4 portfolio-item" data-category="web" data-aos="fade-up">
+        <div class="portfolio-card">
+          <img src="assets/images/crm-lead.png" alt="Web Project">
+          <h5>Corporate Website</h5>
+          <p>Modern responsive website for a corporate client.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 2 -->
+      <div class="col-md-4 portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="100">
+        <div class="portfolio-card">
+          <img src="assets/images/portfolio2.jpg" alt="Mobile App">
+          <h5>E-commerce App</h5>
+          <p>Cross-platform mobile app built with Flutter.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 3 -->
+      <div class="col-md-4 portfolio-item" data-category="erp" data-aos="fade-up" data-aos-delay="200">
+        <div class="portfolio-card">
+          <img src="assets/images/ERP-Dashboard.png" alt="ERP Project">
+          <h5>ERP System</h5>
+          <p>Comprehensive ERP solution for manufacturing business.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 4 -->
+      <div class="col-md-4 portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="300">
+        <div class="portfolio-card">
+          <img src="assets/images/real-estate.png" alt="Web App">
+          <h5>Real Estate Website</h5>
+          <p>Property listing platform with user dashboard.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 5 -->
+      <div class="col-md-4 portfolio-item" data-category="mobile" data-aos="fade-up" data-aos-delay="400">
+        <div class="portfolio-card">
+          <img src="assets/images/portfolio5.jpg" alt="Mobile App">
+          <h5>Health Tracker App</h5>
+          <p>Mobile app for tracking fitness & health metrics.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+      <!-- Portfolio Item 6 -->
+      <div class="col-md-4 portfolio-item" data-category="erp" data-aos="fade-up" data-aos-delay="500">
+        <div class="portfolio-card">
+          <img src="assets/images/crm-dashboard.png" alt="ERP Project">
+          <h5>CRM Solution</h5>
+          <p>Custom CRM for sales & customer management.</p>
+          <a href="#" class="btn btn-sm btn-primary mt-2">View Case Study</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section bg-soft">
+  <div class="container">
+    <div class="glass text-center" data-aos="zoom-in">
+      <h3 class="fw-bold">Inspired by Our Work?</h3>
+      <p class="mt-2">Let’s build something amazing together.</p>
+      <a href="contact.html" class="btn btn-primary mt-3">Get Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer-section">
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- Company Info -->
+      <div class="col-md-4" data-aos="fade-up">
+        <h5 class="fw-bold mb-3">CodeCraftor Solutions</h5>
+        <p class="opacity-75">
+          Smart, scalable & secure software solutions for modern businesses.
+          We build ERP, CRM, web & custom systems that grow your business.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2" data-aos="fade-up" data-aos-delay="100">
+        <h6 class="fw-bold mb-3">Quick Links</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <h6 class="fw-bold mb-3">Our Services</h6>
+        <ul class="list-unstyled footer-links">
+          <li>Web Application</li>
+          <li>ERP & CRM Solutions</li>
+          <li>Custom Software</li>
+          <li>UI / UX Design</li>
+          <li>Maintenance & Support</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <h6 class="fw-bold mb-3">Contact Us</h6>
+        <p class="mb-1">📞 <a href="tel:+8801571326580">+880 1571-326580</a></p>
+        <p class="mb-1">💬 <a href="https://wa.me/8801571326580" target="_blank">WhatsApp Chat</a></p>
+        <p class="mb-1">✉️ info@codecraftor.com</p>
+        <p class="mb-0">📍 Bangladesh</p>
+      </div>
+
+    </div>
+
+    <hr class="my-4 opacity-25" data-aos="fade-in">
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+      <p class="mb-0 opacity-75" data-aos="fade-right">
+        © 2026 CodeCraftor Solutions. All Rights Reserved.
+      </p>
+
+      <div class="footer-social mt-3 mt-md-0" data-aos="fade-left">
+        <a href="#" aria-label="Facebook">🌐</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+        <a href="#" aria-label="GitHub">🐙</a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===== WhatsApp Floating Button ===== -->
+<a href="https://wa.me/8801571326580" target="_blank" id="whatsapp-btn">
+  <img src="assets/images/whatsapp_logo_green.png" alt="WhatsApp Chat" />
+</a>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 1000, once: true });
+
+// Portfolio filter functionality
+const filterBtns = document.querySelectorAll('.filter-btns .btn');
+const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter;
+
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    portfolioItems.forEach(item => {
+      if(filter === 'all' || item.dataset.category === filter){
+        item.style.display = 'block';
+      } else {
+        item.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>

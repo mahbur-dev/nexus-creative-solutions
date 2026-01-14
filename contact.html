@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | CodeCraftor Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Main Style -->
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ===== BACKGROUND ===== -->
+  <div class="bg-animation">
+    <span class="blob one blue"></span>
+    <span class="blob two pink"></span>
+    <span class="blob three blue"></span>
+    <span class="blob four cyan"></span>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav py-3 shadow-sm">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand fw-bold fs-4 text-white" href="#">CodeCraftor</a>
+
+      <!-- Hamburger Toggle for Mobile -->
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link active text-white fw-semibold" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="services.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="portfolio.html">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white fw-semibold" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+<!-- ===== HERO ===== -->
+<section class="hero-section contact-hero text-center">
+  <div class="hero-content" data-aos="zoom-in">
+    <h1 class="fw-bold">Get In Touch</h1>
+    <p class="mt-3">Have a project idea? Let's talk and turn it into reality!</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section class="section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="glass p-4" data-aos="fade-up">
+          <h2 class="mb-4 text-center">Send Us a Message</h2>
+          <form id="contactForm">
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name *</label>
+              <input type="text" class="form-control" id="name" placeholder="Your full name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address *</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="+880 1XXXXXXXXX">
+            </div>
+
+            <div class="mb-3">
+              <label for="service" class="form-label">Select Service</label>
+              <select class="form-select" id="service">
+                <option>Web Application</option>
+                <option>ERP & CRM</option>
+                <option>Custom Software</option>
+                <option>UI/UX Design</option>
+                <option>Maintenance & Support</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message *</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary btn-lg">Submit Request</button>
+            </div>
+          </form>
+          <div id="formSuccess" class="mt-3 text-center text-success" style="display:none;">
+            ✅ Thank you! We will get back to you soon.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT INFO ===== -->
+<section class="section bg-soft">
+  <div class="container">
+    <h2 class="section-title text-center" data-aos="fade-up">Contact Information</h2>
+    <div class="row g-4 text-center mt-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="glass p-3">
+          <h5>📍 Address</h5>
+          <p>Dhaka, Bangladesh</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="glass p-3">
+          <h5>📞 Phone</h5>
+          <p>+880 1571326580</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="glass p-3">
+          <h5>✉ Email</h5>
+          <p>info@codecraftor.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="section">
+  <div class="container text-center">
+    <div class="glass p-4" data-aos="zoom-in">
+      <h3 class="fw-bold">Ready to Start Your Project?</h3>
+      <p>Send us your requirements and we'll get back immediately!</p>
+      <a href="#contactForm" class="btn btn-primary mt-3">Contact Now</a>
+      <a href="tel:+8801571326580" class="btn btn-primary mt-3">Call Us Now</a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer-section">
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <!-- Company Info -->
+      <div class="col-md-4" data-aos="fade-up">
+        <h5 class="fw-bold mb-3">CodeCraftor Solutions</h5>
+        <p class="opacity-75">
+          Smart, scalable & secure software solutions for modern businesses.
+          We build ERP, CRM, web & custom systems that grow your business.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2" data-aos="fade-up" data-aos-delay="100">
+        <h6 class="fw-bold mb-3">Quick Links</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <h6 class="fw-bold mb-3">Our Services</h6>
+        <ul class="list-unstyled footer-links">
+          <li>Web Application</li>
+          <li>ERP & CRM Solutions</li>
+          <li>Custom Software</li>
+          <li>UI / UX Design</li>
+          <li>Maintenance & Support</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <h6 class="fw-bold mb-3">Contact Us</h6>
+        <p class="mb-1">📞 <a href="tel:+8801571326580">+880 1571-326580</a></p>
+        <p class="mb-1">💬 <a href="https://wa.me/8801571326580" target="_blank">WhatsApp Chat</a></p>
+        <p class="mb-1">✉️ info@codecraftor.com</p>
+        <p class="mb-0">📍 Bangladesh</p>
+      </div>
+
+    </div>
+
+    <hr class="my-4 opacity-25" data-aos="fade-in">
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+      <p class="mb-0 opacity-75" data-aos="fade-right">
+        © 2026 CodeCraftor Solutions. All Rights Reserved.
+      </p>
+
+      <div class="footer-social mt-3 mt-md-0" data-aos="fade-left">
+        <a href="#" aria-label="Facebook">🌐</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+        <a href="#" aria-label="GitHub">🐙</a>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+<!-- ===== WhatsApp Floating Button ===== -->
+<a href="https://wa.me/8801571326580" target="_blank" id="whatsapp-btn">
+  <img src="assets/images/whatsapp_logo_green.png" alt="WhatsApp Chat" />
+</a>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({ duration: 1000, once: true });
+
+// Form submit simulation
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('formSuccess').style.display = 'block';
+  this.reset();
+});
+</script>
+
+</body>
+</html>
