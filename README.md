@@ -37,4 +37,4 @@ This repository is a frontend concept/prototype. The contact form currently disp
 
 ## Repository
 
-[View source on GitHub](https://github.com/DM-IT43/nexus-creative-solutions)
+[View source on GitHub](https://github.com/mahbur-dev/nexus-creative-solutions)
